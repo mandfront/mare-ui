@@ -46,7 +46,7 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "style-dictionary": "^5.8.0",
-    "vitest": "^5.1.0"
+    "style-dictionary": "^5.8.1",
+    "vitest": "^5.1.2"
   }
 }
